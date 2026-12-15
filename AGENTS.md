@@ -19,6 +19,7 @@ Requirements: [PRODUCT.md](PRODUCT.md). Verification gate: `bash scripts/test.sh
 - **Requirements:** `PRODUCT.md` says what the product must do; build to its acceptance criteria. If a request conflicts with it, say so instead of guessing.
 - **Done means the gate passes:** `bash scripts/test.sh` is the verification gate the Supervisor runs in each task worktree. Keep it green; add tests beside the code you change.
 - **No fake data:** never ship placeholder or demo values in the UI; use empty states.
+- **Branding:** the project logo is https://raw.githubusercontent.com/chandraveshchaudhari/chandraveshchaudhari/refs/heads/initial_setup/data/logo.png (shown in the GitHub README). Don't replace it.
 - **Never invent facts** in docs, marketing or store listings; claim only what exists.
 - **Git:** commit only when asked; never force-push, rewrite history or delete branches (archive instead). The Supervisor merges verified work to the default branch.
 - **Secrets:** `.env` files and keys stay out of git.
